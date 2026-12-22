@@ -272,10 +272,10 @@ rm -rf /Applications/AliezDesk.app && cp -R ./flutter/build/macos/Build/Products
 要拷给另一台 Mac 安装时才需要：
 
 ```bash
-create-dmg --icon "AliezDesk.app" 200 190 --hide-extension "AliezDesk.app" --window-size 800 400 --app-drop-link 600 185 aliezdesk-1.5.4-aarch64.dmg ./flutter/build/macos/Build/Products/Release/AliezDesk.app
+create-dmg --icon "AliezDesk.app" 200 190 --hide-extension "AliezDesk.app" --window-size 800 400 --app-drop-link 600 185 aliezdesk-1.5.5-aarch64.dmg ./flutter/build/macos/Build/Products/Release/AliezDesk.app
 ```
 
-生成的 `aliezdesk-1.5.4-aarch64.dmg` 在 `~/aliezdesk-build/` 下。在另一台 Mac 上安装后，要执行一次 `xattr -cr /Applications/AliezDesk.app` 才能打开。
+生成的 `aliezdesk-1.5.5-aarch64.dmg` 在 `~/aliezdesk-build/` 下。在另一台 Mac 上安装后，要执行一次 `xattr -cr /Applications/AliezDesk.app` 才能打开。
 
 ---
 

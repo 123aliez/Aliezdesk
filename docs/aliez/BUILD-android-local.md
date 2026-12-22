@@ -317,7 +317,7 @@ cd flutter && flutter build apk --release --target-platform android-arm64 --spli
 WSL 里可以直接复制到 Windows 的“下载”文件夹，再用数据线或聊天工具传到手机：
 
 ```bash
-cp ./flutter/build/app/outputs/flutter-apk/app-arm64-v8a-release.apk "/mnt/c/Users/你的Windows用户名/Downloads/aliezdesk-1.5.4-aarch64.apk"
+cp ./flutter/build/app/outputs/flutter-apk/app-arm64-v8a-release.apk "/mnt/c/Users/你的Windows用户名/Downloads/aliezdesk-1.5.5-aarch64.apk"
 ```
 
 在手机上打开这个 apk 安装。签名相同，会直接覆盖旧版，设置不会丢。

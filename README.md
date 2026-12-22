@@ -5,7 +5,7 @@
 </p>
 
 > [!NOTE]
-> AliezDesk 是基于 [RustDesk](https://github.com/rustdesk/rustdesk) 1.5.4 修改的**非官方**个人自用版本，与 RustDesk 官方没有关联。请只用它连接你自己的、或已获得授权的设备。
+> AliezDesk 是基于 [RustDesk](https://github.com/rustdesk/rustdesk) 1.5.5 修改的**非官方**个人自用版本，与 RustDesk 官方没有关联。请只用它连接你自己的、或已获得授权的设备。
 
 ## 这是什么
 

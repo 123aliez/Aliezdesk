@@ -278,6 +278,7 @@ class _FileManagerPageState extends State<FileManagerPage> {
   @override
   void initState() {
     super.initState();
+    gFFI.fileModel.restoreSortStyle();
     gFFI.start(widget.id,
         isFileTransfer: true,
         loginMethod: widget.loginMethod,

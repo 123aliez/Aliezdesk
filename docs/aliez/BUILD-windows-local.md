@@ -246,19 +246,19 @@ python -m pip install -r requirements.txt
 python .\generate.py -f ..\..\rustdesk\ -o . -e ..\..\rustdesk\AliezDesk.exe
 cd ..\..
 New-Item -ItemType Directory -Force .\out | Out-Null
-Move-Item -Force .\target\release\rustdesk-portable-packer.exe .\out\aliezdesk-1.5.4-x86_64.exe
+Move-Item -Force .\target\release\rustdesk-portable-packer.exe .\out\aliezdesk-1.5.5-x86_64.exe
 ```
 
 成功后安装程序在：
 
 ```
-C:\aliezdesk-build\out\aliezdesk-1.5.4-x86_64.exe
+C:\aliezdesk-build\out\aliezdesk-1.5.5-x86_64.exe
 ```
 
 ### 8. 安装
 
 1. 先退出正在运行的 AliezDesk：右下角托盘图标 → 右键 → 退出。
-2. 双击 `C:\aliezdesk-build\out\aliezdesk-1.5.4-x86_64.exe`，选择“安装”，覆盖原来的安装即可，设置不会丢。
+2. 双击 `C:\aliezdesk-build\out\aliezdesk-1.5.5-x86_64.exe`，选择“安装”，覆盖原来的安装即可，设置不会丢。
 
 只想先试运行、不安装的话，可以直接双击 `C:\aliezdesk-build\rustdesk\AliezDesk.exe`。
 

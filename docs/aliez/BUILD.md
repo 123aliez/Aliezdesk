@@ -1,6 +1,6 @@
 # AliezDesk 部署与编译说明
 
-AliezDesk 是基于 RustDesk 1.5.4 修改的自用版本，和官方版的区别如下：
+AliezDesk 是基于 RustDesk 1.5.5 修改的自用版本，和官方版的区别如下：
 
 - **名称**：应用名改为 AliezDesk。安卓和 macOS 的包名都改为 `com.aliez.desk`。
 - **图标**：换成了自定义图标。
@@ -35,9 +35,9 @@ AliezDesk 是基于 RustDesk 1.5.4 修改的自用版本，和官方版的区别
 
 | 平台 | 产物 | 大约耗时 |
 |---|---|---|
-| 安卓 arm64 | `aliezdesk-1.5.4-aarch64.apk` | 50 分钟 |
-| Windows x64 | `aliezdesk-1.5.4-x86_64.exe` | 60 分钟 |
-| macOS Apple Silicon | `aliezdesk-1.5.4-aarch64.dmg` | 40 分钟 |
+| 安卓 arm64 | `aliezdesk-1.5.5-aarch64.apk` | 50 分钟 |
+| Windows x64 | `aliezdesk-1.5.5-x86_64.exe` | 60 分钟 |
+| macOS Apple Silicon | `aliezdesk-1.5.5-aarch64.dmg` | 40 分钟 |
 
 额度提示：私有仓库每月免费 2000 分钟，Windows 按 2 倍计算，macOS 按 10 倍计算。三端全部编译一次大约消耗 700 分钟。
 
@@ -135,7 +135,7 @@ AliezDesk 是基于 RustDesk 1.5.4 修改的自用版本，和官方版的区别
 
 ### Windows
 
-运行 `aliezdesk-1.5.4-x86_64.exe`。可以直接使用，也可以在程序里点"安装"，安装后可以开机自启，锁屏时也能被控制。
+运行 `aliezdesk-1.5.5-x86_64.exe`。可以直接使用，也可以在程序里点"安装"，安装后可以开机自启，锁屏时也能被控制。
 
 程序没有代码签名，SmartScreen 拦截时点"更多信息 → 仍要运行"。
 
