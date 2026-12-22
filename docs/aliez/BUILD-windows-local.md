@@ -242,7 +242,7 @@ Copy-Item C:\RustDeskTempTopMostWindow\WindowInjection\x64\Release\WindowInjecti
 Get-ChildItem -Recurse -Path .\flutter\build -Filter Runner.res | Select-Object -First 1 | Copy-Item -Destination .\libs\portable\Runner.res
 (Get-Content .\res\manifest.xml) | Where-Object { $_ -notmatch 'dpiAware' } | Set-Content .\res\manifest.xml
 cd .\libs\portable
-python -m pip install -r requirements.txt
+python -m pip install --only-binary=:all: --require-hashes -r ..\..\.github\requirements\portable-pack.txt
 python .\generate.py -f ..\..\rustdesk\ -o . -e ..\..\rustdesk\AliezDesk.exe
 cd ..\..
 New-Item -ItemType Directory -Force .\out | Out-Null
