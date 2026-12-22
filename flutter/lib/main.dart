@@ -37,43 +37,11 @@ int? kWindowId;
 WindowType? kWindowType;
 late List<String> kBootArgs;
 
-String _redactLaunchArgs(List<String> args) {
-  if (args.isNotEmpty && args.first == 'multi_window') {
-    final winId = args.length >= 2 ? args[1] : '?';
-    if (args.length >= 3 && args[2].isNotEmpty) {
-      try {
-        final decoded = jsonDecode(args[2]);
-        if (decoded is Map<String, dynamic>) {
-          const allowedKeys = [
-            'type',
-            'id',
-            'display',
-            'displays',
-            'tab_window_id',
-            'forceRelay',
-            'isRDP',
-          ];
-          final safe = <String, dynamic>{};
-          for (final key in allowedKeys) {
-            if (decoded.containsKey(key)) {
-              safe[key] = decoded[key];
-            }
-          }
-          return '[multi_window, $winId, ${jsonEncode(safe)}]';
-        }
-      } catch (_) {}
-      return '[multi_window, $winId, <redacted>]';
-    }
-    return '[multi_window, $winId]';
-  }
-  return args.toString();
-}
-
 Future<void> main(List<String> args) async {
   earlyAssert();
   WidgetsFlutterBinding.ensureInitialized();
 
-  debugPrint("launch args: ${_redactLaunchArgs(args)}");
+  debugPrint("launch with ${args.length} args");
   kBootArgs = List.from(args);
 
   if (!isDesktop) {
